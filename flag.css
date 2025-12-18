@@ -1,0 +1,15 @@
+.one{
+    width: 100vw;
+    height: 50vh;
+    background-color: orange;
+}
+.two{
+    width: 100vw;
+    height: 50vh;
+    background-color: white;
+}
+.three{
+    width: 100vw;
+    height: 50vh;
+     background-color: green;
+}
